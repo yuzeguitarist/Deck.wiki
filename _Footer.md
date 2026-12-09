@@ -1,0 +1,1 @@
+Generated from [docs/guide](https://github.com/yuzeguitarist/Deck/tree/main/docs/guide). Also at [deckclip.app/docs](https://deckclip.app/docs) and in [Simplified Chinese](https://deckclip.app/zh-cn/docs).
