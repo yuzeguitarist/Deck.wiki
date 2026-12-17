@@ -1,5 +1,8 @@
 LAN sharing sends clipboard items and groups directly between Macs on the same local network. Nothing goes through a server.
 
+> [!NOTE]
+> Deck 1.4.8 uses LAN sharing protocol v3 and requires Deck 1.4.8 or later on both Macs. It is not compatible with Deck 1.4.7 and earlier. For automatic multi-device history sync, see [Sync across devices](https://github.com/yuzeguitarist/Deck/wiki/Sync-across-devices).
+
 ## Turn it on
 
 1. Open **Settings › LAN**.

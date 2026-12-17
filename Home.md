@@ -15,6 +15,7 @@ This guide covers installing Deck, everyday use, automation, and reference table
 - [Paste](https://github.com/yuzeguitarist/Deck/wiki/Paste): plain text, quick paste, queue mode, paste by typing, and Cursor Assistant.
 - [Previews and smart detection](https://github.com/yuzeguitarist/Deck/wiki/Previews-and-smart-detection): previews, OCR, calculations, links, and code.
 - [Privacy and security](https://github.com/yuzeguitarist/Deck/wiki/Privacy-and-security): what Deck skips and how it protects your history.
+- [Sync across devices](https://github.com/yuzeguitarist/Deck/wiki/Sync-across-devices): sync history and tags through iCloud or nearby devices, and use Deck AI on iPhone.
 - [Share between Macs](https://github.com/yuzeguitarist/Deck/wiki/Share-between-Macs): send items to other Macs on your network.
 
 ## Automation

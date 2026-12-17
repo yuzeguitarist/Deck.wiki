@@ -12,6 +12,7 @@
 - [Paste](https://github.com/yuzeguitarist/Deck/wiki/Paste)
 - [Previews and smart detection](https://github.com/yuzeguitarist/Deck/wiki/Previews-and-smart-detection)
 - [Privacy and security](https://github.com/yuzeguitarist/Deck/wiki/Privacy-and-security)
+- [Sync across devices](https://github.com/yuzeguitarist/Deck/wiki/Sync-across-devices)
 - [Share between Macs](https://github.com/yuzeguitarist/Deck/wiki/Share-between-Macs)
 
 **Automation**
