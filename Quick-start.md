@@ -1,4 +1,4 @@
-This page assumes Deck is installed and has Accessibility permission. See [Installation](https://github.com/yuzeguitarist/Deck/wiki/Installation) if not.
+These steps assume [direct paste](https://github.com/yuzeguitarist/Deck/wiki/Installation) is enabled. If Deck only copies the item, switch back to the destination app and press **⌘V**.
 
 ## Copy, find, and paste
 

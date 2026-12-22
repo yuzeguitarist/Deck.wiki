@@ -1,4 +1,4 @@
-Shortcuts marked with an asterisk (*) need Accessibility permission. See [Installation](https://github.com/yuzeguitarist/Deck/wiki/Installation).
+Shortcuts marked with an asterisk (*) need Accessibility permission. The name of this setting depends on your macOS version. See [Installation](https://github.com/yuzeguitarist/Deck/wiki/Installation).
 
 ## Global shortcuts
 

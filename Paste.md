@@ -2,13 +2,15 @@
 
 Select an item and press **Return**, or double-click it. Deck closes the panel and pastes into the app you were using.
 
-Pasting into other apps needs Accessibility permission. Without it, Deck copies the item to the clipboard and you paste with **⌘V**. See [Installation](https://github.com/yuzeguitarist/Deck/wiki/Installation).
+Direct paste requires permission to send keystrokes. On macOS 27.3 or later, access to selected apps may still prevent this. To paste manually, choose **Set Up Later** if prompted, switch to the destination app and press **⌘V**. See [Installation](https://github.com/yuzeguitarist/Deck/wiki/Installation).
 
-If double-clicking or **Return** only copies, check that **Double-Click to Paste** is on in **Settings › General**.
+If you expected direct paste, check both **Double-Click to Paste** and **Permissions** in **Settings › General**.
 
 ## Paste several items
 
 Select several items (see [History and organization](https://github.com/yuzeguitarist/Deck/wiki/History-and-organization#select-several-items)) and press **Return**. Texts are pasted as one, each on its own line, and images and files as files. If you select both, Deck pastes the texts and the files one after the other, in the order you chose.
+
+If Deck beeps when you try to paste a mixed selection with limited access on macOS 27.3 or later, try pasting each item separately. Some app-specific formats cannot be combined on the clipboard.
 
 To paste them one at a time instead, press **⌥Q** with the items selected. They go into the [queue](#queue-mode) in the same order.
 
